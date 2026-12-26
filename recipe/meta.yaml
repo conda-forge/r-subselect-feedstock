@@ -3,7 +3,7 @@
 
 package:
   name: r-subselect
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 499214fb1c036d9b2808140d38ffcb888e567534e10384e708adac7a0e1860fd
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
